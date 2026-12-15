@@ -3,7 +3,8 @@ import { X } from 'lucide-react';
 import MohuaBuildingImg from '../../assets/mohua-building.jpg';
 import './FirstVisitModals.css';
 
-const INDIA_PARTNERSHIPS_URL = 'https://www.clark-asia.com/about/india-partnerships';
+const INDIA_PARTNERSHIPS_URL = 'https://www.clark-construction.in/about/india-partnerships';
+const INDIA_PARTNERSHIPS_LABEL = INDIA_PARTNERSHIPS_URL.replace(/^https?:\/\//, '');
 
 export default function FirstVisitModals() {
   const [step, setStep] = useState('fraud'); // 'fraud' | 'india' | null
@@ -182,7 +183,7 @@ export default function FirstVisitModals() {
                           rel="noopener noreferrer"
                           className="fvm-india-link"
                         >
-                          www.clark-asia.com/about/india-partnerships
+                          {INDIA_PARTNERSHIPS_LABEL}
                         </a>
                         , government authorities, municipal bodies, engineering partners, and the
                         public can inspect the official Memorandum of Understanding between MoHUA
