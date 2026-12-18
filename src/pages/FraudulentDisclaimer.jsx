@@ -64,12 +64,12 @@ export default function FraudulentDisclaimer() {
 
               <li style={{ paddingLeft: '8px' }}>
                 The email address indicated in the phony job vacancy posting does not end in official Clark domains: <strong>clarkindia.com</strong> or <strong>clarkconstruction.com</strong> (phony solicitations typically come from @gmail.com, @yahoo.com, @clark-construction.com, or @clarkconstruction.us). Official correspondence originates strictly from verified addresses such as{' '}
-                <a href="mailto:recruitment@clarkindia.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
-                  recruitment@clarkindia.com
+                <a href="mailto:recruitment@clark-india.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
+                  recruitment@clark-india.com
                 </a>{' '}
                 or{' '}
-                <a href="mailto:talentacquisition@clarkindia.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
-                  talentacquisition@clarkindia.com
+                <a href="mailto:talentacquisition@clark-india.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
+                  talentacquisition@clark-india.com
                 </a>.
               </li>
 
@@ -105,12 +105,12 @@ export default function FraudulentDisclaimer() {
               </h4>
               <p style={{ margin: 0, fontSize: '0.95rem', color: '#475569', lineHeight: '1.6' }}>
                 If you receive a suspicious job offer or recruitment communication, please forward the email with full headers directly to our legal compliance and recruitment departments at{' '}
-                <a href="mailto:legal@clarkindia.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
-                  legal@clarkindia.com
+                <a href="mailto:legal@clark-india.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
+                  legal@clark-india.com
                 </a>{' '}
                 and{' '}
-                <a href="mailto:recruitment@clarkindia.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
-                  recruitment@clarkindia.com
+                <a href="mailto:recruitment@clark-india.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
+                  recruitment@clark-india.com
                 </a>.
               </p>
             </div>

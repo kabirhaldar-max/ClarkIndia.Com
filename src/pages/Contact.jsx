@@ -95,7 +95,7 @@ const OFFICES = [
     address: "Altimus, Level 35, Pandurang Budhkar Marg, Worli",
     zip: "Mumbai – 400018, Maharashtra, India",
     phone: "+91 (22) 6988-4000",
-    email: "hrd@clarkindia.com",
+    email: "hrd@clark-india.com",
     isPrimary: true
   },
   {
@@ -118,7 +118,7 @@ const DEPARTMENT_CONTACTS = [
   {
     dept: "Human Resources Department",
     badge: "Corporate & HR",
-    email: "hrd@clarkindia.com",
+    email: "hrd@clark-india.com",
     desc: "General corporate governance, employee relations, policy administration, and executive affairs.",
     icon: Users,
     color: "#38BDF8"
@@ -126,7 +126,7 @@ const DEPARTMENT_CONTACTS = [
   {
     dept: "Legal & Corporate Compliance",
     badge: "Legal & Governance",
-    email: "legal@clarkindia.com",
+    email: "legal@clark-india.com",
     desc: "Regulatory filings, contract administration, NDAs, statutory compliance, and corporate legal notices.",
     icon: ShieldCheck,
     color: "#60A5FA"
@@ -134,7 +134,7 @@ const DEPARTMENT_CONTACTS = [
   {
     dept: "Careers & Recruitment",
     badge: "Hiring & Resumes",
-    email: "recruitment@clarkindia.com",
+    email: "recruitment@clark-india.com",
     desc: "Active job openings, candidate evaluations, resume submissions, and interview scheduling.",
     icon: Briefcase,
     color: "#34D399"
@@ -142,7 +142,7 @@ const DEPARTMENT_CONTACTS = [
   {
     dept: "Talent Acquisition",
     badge: "Executive Sourcing",
-    email: "talentacquisition@clarkindia.com",
+    email: "talentacquisition@clark-india.com",
     desc: "Executive search, senior leadership staffing, and specialized engineering talent pipelines.",
     icon: UserPlus,
     color: "#F59E0B"
@@ -150,7 +150,7 @@ const DEPARTMENT_CONTACTS = [
   {
     dept: "Candidate & Employee Onboarding",
     badge: "New Hires",
-    email: "onboarding@clarkindia.com",
+    email: "onboarding@clark-india.com",
     desc: "New hire verification, induction schedules, credentials validation, and joining logistics.",
     icon: UserCheck,
     color: "#A78BFA"
