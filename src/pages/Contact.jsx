@@ -95,7 +95,7 @@ const OFFICES = [
     address: "Altimus, Level 35, Pandurang Budhkar Marg, Worli",
     zip: "Mumbai – 400018, Maharashtra, India",
     phone: "+91 (22) 6988-4000",
-    email: "hrd@clark-india.com",
+    email: "hrd@clarkcorpindia.com",
     isPrimary: true
   },
   {
@@ -118,7 +118,7 @@ const DEPARTMENT_CONTACTS = [
   {
     dept: "Human Resources Department",
     badge: "Corporate & HR",
-    email: "hrd@clark-india.com",
+    email: "hrd@clarkcorpindia.com",
     desc: "General corporate governance, employee relations, policy administration, and executive affairs.",
     icon: Users,
     color: "#38BDF8"

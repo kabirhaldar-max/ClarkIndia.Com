@@ -43,8 +43,8 @@ export default function EmploymentVerification() {
                 onboarding@clark-india.com
               </a>{' '}
               or{' '}
-              <a href="mailto:hrd@clark-india.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
-                hrd@clark-india.com
+              <a href="mailto:hrd@clarkcorpindia.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
+                hrd@clarkcorpindia.com
               </a>.
             </p>
           </div>
