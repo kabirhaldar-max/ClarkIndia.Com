@@ -607,6 +607,7 @@ export default function Contact() {
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'space-between',
+                    minWidth: 0,
                     boxShadow: 'var(--shadow-card)',
                     transition: 'all 0.25s ease',
                     position: 'relative'
@@ -660,24 +661,25 @@ export default function Contact() {
                     </p>
                   </div>
 
-                  <div style={{ borderTop: '1px solid rgba(255, 255, 255, 0.08)', paddingTop: '16px' }}>
+                  <div style={{ borderTop: '1px solid rgba(255, 255, 255, 0.08)', paddingTop: '16px', minWidth: 0 }}>
                     <a
                       href={`mailto:${item.email}`}
                       style={{
-                        display: 'inline-flex',
+                        display: 'flex',
                         alignItems: 'center',
                         gap: '8px',
+                        maxWidth: '100%',
                         color: '#38BDF8',
                         textDecoration: 'none',
-                        fontSize: '0.92rem',
+                        fontSize: '0.86rem',
                         fontWeight: 600,
                         transition: 'color 0.2s ease'
                       }}
                       onMouseEnter={(e) => e.currentTarget.style.color = '#FFFFFF'}
                       onMouseLeave={(e) => e.currentTarget.style.color = '#38BDF8'}
                     >
-                      <Mail size={16} />
-                      <span>{item.email}</span>
+                      <Mail size={16} style={{ flexShrink: 0 }} />
+                      <span style={{ overflowWrap: 'anywhere', wordBreak: 'break-word', minWidth: 0 }}>{item.email}</span>
                     </a>
                   </div>
                 </div>
