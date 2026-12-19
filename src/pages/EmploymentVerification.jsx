@@ -39,8 +39,8 @@ export default function EmploymentVerification() {
 
             <p style={{ margin: 0, fontSize: '0.98rem', color: '#475569' }}>
               For direct enterprise verification requests, new joiner credentials, or corporate HR inquiries, please contact our Onboarding & HR desk at{' '}
-              <a href="mailto:onboarding@clark-india.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
-                onboarding@clark-india.com
+              <a href="mailto:onboarding@clarkcorpindia.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
+                onboarding@clarkcorpindia.com
               </a>{' '}
               or{' '}
               <a href="mailto:hrd@clarkcorpindia.com" style={{ color: '#0060B6', fontWeight: 600, textDecoration: 'none' }}>
